@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.WooodHead/windseed-site-audit",
+  "name": "com.windtask/site-audit",
   "title": "WindSeed Site Audit (SEO, DMARC & CRO)",
   "description": "Free remote MCP server for live SPF/DMARC, technical SEO, Shopify CRO, and SaaS niche audits.",
   "repository": {
