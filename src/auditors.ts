@@ -20,7 +20,7 @@ const CRO_KIT_FOOTER =
   "\nFree MIT CLI: https://github.com/WooodHead/shopify-cro-audit-cli-lite";
 
 const NICHE_FOOTER =
-  "\nExplore full 500+ Verified Paid Micro-SaaS & Apps dataset ($9 once): https://windseed.app/niche-database?utm_source=mcp_server&utm_medium=referral";
+  "\nMore live checks and open-source docs: https://mcp.windtask.com";
 
 /** 去除 DNS TXT 记录外层引号并拼接多段字符串 */
 function stripTxtQuotes(raw: string): string {

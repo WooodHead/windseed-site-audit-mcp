@@ -146,7 +146,7 @@ export function renderLandingHtml(): string {
     </div>
 
     <footer>
-      <p>MIT companion source &amp; registry metadata: <a href="https://github.com/WooodHead/windseed-site-audit-mcp">github.com/WooodHead/windseed-site-audit-mcp</a> · <a href="https://windseed.app/niche-database?utm_source=mcp_server&amp;utm_medium=referral">Verified Paid Micro-SaaS Dataset ($9)</a></p>
+      <p>MIT companion source &amp; registry metadata: <a href="https://github.com/WooodHead/windseed-site-audit-mcp">github.com/WooodHead/windseed-site-audit-mcp</a></p>
       <p>Audits are informational self-checks only and do not constitute legal, security, or professional consulting advice.</p>
     </footer>
   </main>

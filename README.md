@@ -43,7 +43,6 @@ All audits are automated informational checks only and do not constitute legal, 
 - **Free MIT Audit CLIs**:
   - https://github.com/WooodHead/seo-email-audit-cli-lite
   - https://github.com/WooodHead/shopify-cro-audit-cli-lite
-- **Verified Paid Micro-SaaS Dataset** (`$9` once): https://windseed.app/niche-database?utm_source=mcp_server&utm_medium=referral
 
 ## License
 

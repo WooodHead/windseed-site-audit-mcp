@@ -83,17 +83,17 @@ describe("auditors", () => {
     const res = searchPaidSaasNiches({ query: "seo", limit: 20 });
     expect(res.matches.length).toBeGreaterThan(0);
     expect(res.matches.length).toBeLessThanOrEqual(5);
-    expect(res.text).toContain("niche-database");
+    expect(res.text).not.toContain("niche-database");
     expect(res.text).not.toContain("ai-workflow-vault");
   });
 
-  it("excludes checklist pack promotions from the landing page", () => {
+  it("excludes checklist pack and dataset promotions from the landing page", () => {
     const html = renderLandingHtml();
     expect(html).not.toContain("claude-mcp-kit");
     expect(html).not.toContain("ai-workflow-vault");
     expect(html).not.toContain("seo-deliverability-kit");
     expect(html).not.toContain("shopify-cro-kit");
-    expect(html).toContain("niche-database");
+    expect(html).not.toContain("niche-database");
   });
 });
 
