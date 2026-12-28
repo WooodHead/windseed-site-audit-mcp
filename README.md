@@ -38,13 +38,12 @@ claude mcp add --transport http windseed-site-audit https://mcp.windtask.com/mcp
 
 All audits are automated informational checks only and do not constitute legal, security, or professional consulting advice. Remote URL fetchers strictly block private/local/metadata addresses and non-standard ports.
 
-## Optional Full Offline Packs
+## Related Resources
 
-- **Technical SEO & Email Deliverability Audit Pack** (165 checks, 14-day schedule, 2 Python CLIs, offline CSV app — `$21.75` once w/ `WELCOME25`): https://windseed.app/seo-deliverability-kit
-- **E-Commerce & Shopify CRO Audit Pack** (150 checks, 20 A/B tests, 8 templates, lift calc — `$21.75` once w/ `WELCOME25`): https://windseed.app/shopify-cro-kit
-- **Claude Code, Cursor & MCP Production Kit** (110 files: 24 `CLAUDE.md`, 55 `.mdc` rules, OpenAPI-to-MCP CLIs — `$21.75` once w/ `WELCOME25`): https://windseed.app/claude-mcp-kit
-- **AI Chat & Research Workflow Vault** (180 workflows + Obsidian export CLI — `$18.75` once w/ `WELCOME25`): https://windseed.app/ai-workflow-vault
-- **800+ Verified Paid Apps & Micro-SaaS CSV** (`$9` once): https://windseed.app/niche-database
+- **Free MIT Audit CLIs**:
+  - https://github.com/WooodHead/seo-email-audit-cli-lite
+  - https://github.com/WooodHead/shopify-cro-audit-cli-lite
+- **Verified Paid Micro-SaaS Dataset** (`$9` once): https://windseed.app/niche-database
 
 ## License
 

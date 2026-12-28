@@ -1,4 +1,4 @@
-// 4 个免登录免费实时审查与商业基准查询工具，返回可直接执行的修复建议与对应完整工具包地址。
+// 4 个免登录免费实时审查与商业基准查询工具，返回可直接执行的修复建议及开源工具或商业数据集地址。
 
 import { VERIFIED_BENCHMARKS, type NicheBenchmark } from "./benchmarks";
 import { normalizeDomain, normalizePublicUrl, safeFetchText } from "./security";
@@ -14,13 +14,13 @@ type DohAnswer = { name?: string; type?: number; data?: string };
 type DohResponse = { Status?: number; Answer?: DohAnswer[] };
 
 const SEO_KIT_FOOTER =
-  "\nFull 165-check Technical SEO & Email Deliverability Audit Pack + offline Python CLIs ($21.75 once w/ code WELCOME25): https://windseed.app/seo-deliverability-kit | Free MIT CLI: https://github.com/WooodHead/seo-email-audit-cli-lite";
+  "\nFree MIT CLI: https://github.com/WooodHead/seo-email-audit-cli-lite";
 
 const CRO_KIT_FOOTER =
-  "\nFull 150-check E-Commerce & Shopify CRO Audit Pack + 20 A/B tests + lift calc ($21.75 once w/ code WELCOME25): https://windseed.app/shopify-cro-kit | Free MIT CLI: https://github.com/WooodHead/shopify-cro-audit-cli-lite";
+  "\nFree MIT CLI: https://github.com/WooodHead/shopify-cro-audit-cli-lite";
 
 const NICHE_FOOTER =
-  "\nUnlock full 800+ Verified Paid Apps & Micro-SaaS CSV ($9 once): https://windseed.app/niche-database | AI Chat & Research Workflow Vault ($18.75 once w/ WELCOME25): https://windseed.app/ai-workflow-vault";
+  "\nExplore full 500+ Verified Paid Micro-SaaS & Apps dataset ($9 once): https://windseed.app/niche-database";
 
 /** 去除 DNS TXT 记录外层引号并拼接多段字符串 */
 function stripTxtQuotes(raw: string): string {

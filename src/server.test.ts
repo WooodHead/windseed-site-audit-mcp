@@ -6,6 +6,7 @@ import {
   searchPaidSaasNiches,
 } from "./auditors";
 import { handleMcpRpc } from "./index";
+import { renderLandingHtml } from "./landing";
 import { normalizeDomain, normalizePublicUrl } from "./security";
 
 describe("security guards", () => {
@@ -37,7 +38,8 @@ describe("auditors", () => {
       mtaSts: ["v=STSv1; id=20260101"],
     });
     expect(good.score).toBe(100);
-    expect(good.text).toContain("seo-deliverability-kit");
+    expect(good.text).not.toContain("seo-deliverability-kit");
+    expect(good.text).toContain("seo-email-audit-cli-lite");
 
     const bad = evaluateEmailDnsRecords("broken.example", {
       mx: ["10 mail.broken.example"],
@@ -73,7 +75,8 @@ describe("auditors", () => {
     </head><body><p>$29.00</p><button>Add to cart</button><p>Free shipping & 30-day money-back guarantee. 4.8 stars (120 reviews). Pay with Shop Pay.</p></body></html>`;
     const res = evaluateShopifyCroHtml("https://shop.example/products/mug", html);
     expect(res.score).toBe(100);
-    expect(res.text).toContain("shopify-cro-kit");
+    expect(res.text).not.toContain("shopify-cro-kit");
+    expect(res.text).toContain("shopify-cro-audit-cli-lite");
   });
 
   it("caps search_paid_saas_niches at 5 real verified benchmarks", () => {
@@ -81,6 +84,16 @@ describe("auditors", () => {
     expect(res.matches.length).toBeGreaterThan(0);
     expect(res.matches.length).toBeLessThanOrEqual(5);
     expect(res.text).toContain("niche-database");
+    expect(res.text).not.toContain("ai-workflow-vault");
+  });
+
+  it("excludes checklist pack promotions from the landing page", () => {
+    const html = renderLandingHtml();
+    expect(html).not.toContain("claude-mcp-kit");
+    expect(html).not.toContain("ai-workflow-vault");
+    expect(html).not.toContain("seo-deliverability-kit");
+    expect(html).not.toContain("shopify-cro-kit");
+    expect(html).toContain("niche-database");
   });
 });
 
