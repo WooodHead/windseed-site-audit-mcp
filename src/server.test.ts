@@ -40,6 +40,7 @@ describe("auditors", () => {
     expect(good.score).toBe(100);
     expect(good.text).not.toContain("seo-deliverability-kit");
     expect(good.text).toContain("seo-email-audit-cli-lite");
+    expect(good.text).toContain("https://audit.windtask.com/#pricing");
 
     const bad = evaluateEmailDnsRecords("broken.example", {
       mx: ["10 mail.broken.example"],
@@ -94,6 +95,8 @@ describe("auditors", () => {
     expect(html).not.toContain("seo-deliverability-kit");
     expect(html).not.toContain("shopify-cro-kit");
     expect(html).not.toContain("niche-database");
+    expect(html).toContain("https://glama.ai/mcp/connectors/com.windtask/site-audit");
+    expect(html).toContain("https://audit.windtask.com/#pricing");
   });
 });
 

@@ -96,6 +96,22 @@ export function renderLandingHtml(): string {
       color: var(--muted);
       font-size: 15px;
     }
+    .cta-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .cta-link:hover { text-decoration: underline; }
+    .badge-row {
+      margin: 10px 0 14px;
+    }
+    .badge-row img {
+      display: block;
+      height: 20px;
+    }
     footer {
       margin-top: 56px;
       padding-top: 20px;
@@ -145,7 +161,26 @@ export function renderLandingHtml(): string {
       <p class="tool-desc">Searches 40 verified commercial SaaS, SEO, e-commerce, and productivity benchmarks (returns up to 5 free matches per query).</p>
     </div>
 
+    <h2>Need a Custom Review?</h2>
+    <p class="tool-desc">The 4 live MCP tools above stay free. If you want human-verified pricing research or a conversion rewrite for your own site, order directly on TeardownDesk:</p>
+    <div class="tool-row">
+      <div class="tool-name">Competitor Pricing &amp; Pain-Point Pack · $20 one-time (24h)</div>
+      <p class="tool-desc">15–25 real paying competitors with exact tier pricing, recurring pain points from public reviews, and 20 matched launch directories.</p>
+      <a class="cta-link" href="https://audit.windtask.com/#pricing">View pricing &amp; order →</a>
+    </div>
+    <div class="tool-row">
+      <div class="tool-name">Full Teardown + Rewrite &amp; Launch Kit · $100 one-time (48h)</div>
+      <p class="tool-desc">Desktop and mobile landing teardown, rewritten hero and pricing tiers, 5 tailored community launch drafts, and a 30-directory submission kit.</p>
+      <a class="cta-link" href="https://audit.windtask.com/#pricing">View pricing &amp; order →</a>
+    </div>
+
     <footer>
+      <div class="badge-row">
+        <a href="https://glama.ai/mcp/connectors/com.windtask/site-audit" rel="noopener noreferrer">
+          <img src="https://glama.ai/mcp/connectors/com.windtask/site-audit/badges/score.svg" alt="WindSeed Site Audit MCP connector score on Glama" />
+        </a>
+      </div>
+      <p>Listed on <a href="https://glama.ai/mcp/connectors/com.windtask/site-audit" rel="noopener noreferrer">Glama MCP Connectors</a> · Free web scanner: <a href="https://audit.windtask.com/">audit.windtask.com</a></p>
       <p>MIT companion source &amp; registry metadata: <a href="https://github.com/WooodHead/windseed-site-audit-mcp">github.com/WooodHead/windseed-site-audit-mcp</a></p>
       <p>Audits are informational self-checks only and do not constitute legal, security, or professional consulting advice.</p>
     </footer>

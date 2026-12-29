@@ -14,13 +14,13 @@ type DohAnswer = { name?: string; type?: number; data?: string };
 type DohResponse = { Status?: number; Answer?: DohAnswer[] };
 
 const SEO_KIT_FOOTER =
-  "\nFree MIT CLI: https://github.com/WooodHead/seo-email-audit-cli-lite";
+  "\nFree MIT CLI: https://github.com/WooodHead/seo-email-audit-cli-lite\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
 
 const CRO_KIT_FOOTER =
-  "\nFree MIT CLI: https://github.com/WooodHead/shopify-cro-audit-cli-lite";
+  "\nFree MIT CLI: https://github.com/WooodHead/shopify-cro-audit-cli-lite\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
 
 const NICHE_FOOTER =
-  "\nMore live checks and open-source docs: https://mcp.windtask.com";
+  "\nMore live checks and open-source docs: https://mcp.windtask.com\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
 
 /** 去除 DNS TXT 记录外层引号并拼接多段字符串 */
 function stripTxtQuotes(raw: string): string {
