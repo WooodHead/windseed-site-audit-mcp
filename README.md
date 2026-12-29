@@ -34,6 +34,15 @@ claude mcp add --transport http windseed-site-audit https://mcp.windtask.com/mcp
 | `audit_shopify_cro` | `{ url }` | Mobile readiness, Product/Offer JSON-LD, visible pricing, primary purchase CTA, shipping/refund cues, reviews, express checkout cues, and OG tags |
 | `search_paid_saas_niches` | `{ query?, category?, limit? }` | Searches 40 curated commercial SaaS, SEO, e-commerce, and productivity benchmarks (up to 5 matches free) |
 
+## Glama MCP Server Listing
+
+[![WindSeed Site Audit MCP server](https://glama.ai/mcp/servers/WooodHead/windseed-site-audit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/WooodHead/windseed-site-audit-mcp)
+
+View this server on [Glama](https://glama.ai/mcp/servers/WooodHead/windseed-site-audit-mcp) (or via its [Glama remote connector listing](https://glama.ai/mcp/connectors/com.windtask/site-audit)) to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Self-Check Notice
 
 All audits are automated informational checks only and do not constitute legal, security, or professional consulting advice. Remote URL fetchers strictly block private/local/metadata addresses and non-standard ports.
