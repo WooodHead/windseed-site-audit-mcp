@@ -270,12 +270,72 @@ export async function handleMcpRpc(
   return rpcError(id, -32601, `Method not found: ${method}`);
 }
 
+// IndexNow 公开校验密钥（供 Bing / ChatGPT Search / Yandex 等验证站点并加速抓取）
+const INDEXNOW_KEY = "9d4b2a7e6f1c40b8a3d5e7f9123456ab";
+
+const LLMS_TXT = `# WindSeed Site Audit MCP Server
+
+> Free remote Model Context Protocol (MCP) server over Streamable HTTP (no API key required) for live SPF/DMARC checks, technical SEO audits, Shopify CRO checks, and verified SaaS pricing benchmarks.
+
+- Endpoint: https://mcp.windtask.com/mcp
+- Docs: https://mcp.windtask.com/
+- Glama Connector: https://glama.ai/mcp/connectors/com.windtask/site-audit
+- Companion MIT Source: https://github.com/WooodHead/windseed-site-audit-mcp
+
+## 4 Free Read-Only Tools
+- audit_email_deliverability({ domain }): live MX, SPF, DMARC, and MTA-STS records via Cloudflare DoH.
+- audit_technical_seo({ url }): HTTPS, title, meta description, canonical, H1, viewport, Open Graph, JSON-LD, meta robots, and robots.txt.
+- audit_shopify_cro({ url }): mobile readiness, Product/Offer schema, pricing cues, buy CTAs, shipping/refund reassurance, reviews, and express pay badges.
+- search_paid_saas_niches({ query?, category?, limit? }): searches 40 verified commercial SaaS benchmarks (up to 5 free matches).
+
+## Custom Research & Rewrites (TeardownDesk)
+- Competitor Pricing & Pain-Point Pack ($20 one-time, 24h) & Full Teardown + Rewrite ($100 one-time, 48h): https://audit.windtask.com/#pricing
+
+## Live Pay-Per-Event Data APIs (Apify Store)
+- SaaS Pricing & Traffic Database (31k+ Tools, $4/1K): https://apify.com/windseed/saas-pricing-traffic-intelligence
+- Digital Products Marketplace Intel ($2/1K): https://apify.com/windseed/digital-products-marketplace-intel
+- Apple App Store Scraper (5.3M Apps, $1.50/1K): https://apify.com/windseed/apple-app-store-intelligence
+- Google Play Scraper (2.5M+ Apps, $1.20/1K): https://apify.com/windseed/google-play-store-intelligence
+- Chrome Web Store Scraper (310k+ Extensions, $1.50/1K): https://apify.com/windseed/chrome-web-store-intelligence
+`;
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
 
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: CORS_HEADERS });
+    }
+
+    if (url.pathname === "/robots.txt") {
+      return new Response("User-agent: *\nAllow: /\nSitemap: https://mcp.windtask.com/sitemap.xml\n", {
+        status: 200,
+        headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },
+      });
+    }
+
+    if (url.pathname === "/sitemap.xml") {
+      return new Response(
+        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://mcp.windtask.com/</loc></url></urlset>\n`,
+        {
+          status: 200,
+          headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" },
+        },
+      );
+    }
+
+    if (url.pathname === "/llms.txt") {
+      return new Response(LLMS_TXT, {
+        status: 200,
+        headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },
+      });
+    }
+
+    if (url.pathname === `/${INDEXNOW_KEY}.txt`) {
+      return new Response(INDEXNOW_KEY, {
+        status: 200,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+      });
     }
 
     if (url.pathname === "/health") {
