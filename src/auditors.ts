@@ -20,7 +20,7 @@ const CRO_KIT_FOOTER =
   "\nFree MIT CLI: https://github.com/WooodHead/shopify-cro-audit-cli-lite\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
 
 const NICHE_FOOTER =
-  "\nMore live checks and open-source docs: https://mcp.windtask.com\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
+  "\nMore live checks and open-source docs: https://mcp.windtask.com\nLive Pay-Per-Event APIs (Apify Store): 31k+ SaaS ($4/1K) https://apify.com/windseed/saas-pricing-traffic-intelligence | Digital Products ($2/1K) https://apify.com/windseed/digital-products-marketplace-intel\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
 
 /** 去除 DNS TXT 记录外层引号并拼接多段字符串 */
 function stripTxtQuotes(raw: string): string {

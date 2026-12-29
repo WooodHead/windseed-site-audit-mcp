@@ -174,6 +174,27 @@ export function renderLandingHtml(): string {
       <a class="cta-link" href="https://audit.windtask.com/#pricing">View pricing &amp; order →</a>
     </div>
 
+    <h2>Live Pay-Per-Event Data APIs (Apify Store)</h2>
+    <p class="tool-desc">Need bulk programmatic access beyond the 5-row free MCP lookup? Run any of our live Apify Store Actors directly with pay-per-event billing:</p>
+    <div class="tool-row">
+      <div class="tool-name">SaaS Pricing &amp; Traffic Database (31k+ Tools) · $4/1K</div>
+      <p class="tool-desc">Structured SaaS entry prices, billing models, payment providers, and traffic signals.</p>
+      <a class="cta-link" href="https://apify.com/windseed/saas-pricing-traffic-intelligence" rel="noopener noreferrer">Open on Apify Store →</a>
+    </div>
+    <div class="tool-row">
+      <div class="tool-name">Digital Products Marketplace Intel · $2/1K</div>
+      <p class="tool-desc">Gumroad, AppSumo, and Shopify product pricing, ratings, and sales-signal records.</p>
+      <a class="cta-link" href="https://apify.com/windseed/digital-products-marketplace-intel" rel="noopener noreferrer">Open on Apify Store →</a>
+    </div>
+    <div class="tool-row">
+      <div class="tool-name">App Store, Google Play &amp; Chrome Web Store APIs · $1.20–$1.50/1K</div>
+      <p class="tool-desc">
+        <a class="cta-link" style="margin-top:0;margin-right:16px" href="https://apify.com/windseed/apple-app-store-intelligence" rel="noopener noreferrer">Apple App Store ($1.50/1K) →</a>
+        <a class="cta-link" style="margin-top:0;margin-right:16px" href="https://apify.com/windseed/google-play-store-intelligence" rel="noopener noreferrer">Google Play ($1.20/1K) →</a>
+        <a class="cta-link" style="margin-top:0" href="https://apify.com/windseed/chrome-web-store-intelligence" rel="noopener noreferrer">Chrome Web Store ($1.50/1K) →</a>
+      </p>
+    </div>
+
     <footer>
       <div class="badge-row">
         <a href="https://glama.ai/mcp/connectors/com.windtask/site-audit" rel="noopener noreferrer">

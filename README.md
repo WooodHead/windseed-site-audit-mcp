@@ -40,7 +40,7 @@ All audits are automated informational checks only and do not constitute legal, 
 
 ## Related Resources
 
-- **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=windseed_site_audit_mcp
+- **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=windseed_site_audit_mcp (custom competitor pricing brief `$20` / full teardown & rewrite `$100`: https://audit.windtask.com/#pricing)
 - **Live Pay-Per-Event Data Actors (Apify Store)**:
   - [SaaS Pricing & Traffic Intelligence](https://apify.com/windseed/saas-pricing-traffic-intelligence)
   - [Digital Products Marketplace Intel](https://apify.com/windseed/digital-products-marketplace-intel)

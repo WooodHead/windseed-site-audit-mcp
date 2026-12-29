@@ -86,6 +86,8 @@ describe("auditors", () => {
     expect(res.matches.length).toBeLessThanOrEqual(5);
     expect(res.text).not.toContain("niche-database");
     expect(res.text).not.toContain("ai-workflow-vault");
+    expect(res.text).toContain("apify.com/windseed/saas-pricing-traffic-intelligence");
+    expect(res.text).toContain("audit.windtask.com/#pricing");
   });
 
   it("excludes checklist pack and dataset promotions from the landing page", () => {
