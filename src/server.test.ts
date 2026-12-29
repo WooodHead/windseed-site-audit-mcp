@@ -135,6 +135,7 @@ describe("MCP JSON-RPC handler", () => {
     });
     const callJson = (await callResp.json()) as { result: { content: Array<{ text: string }> } };
     expect(callJson.result.content[0].text).toContain("shopify");
+    expect(callJson.result.content[0].text).toContain("https://marketscope.windseed.app/#pricing");
 
     const badResp = await handleMcpRpc({
       jsonrpc: "2.0",

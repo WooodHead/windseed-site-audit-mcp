@@ -19,8 +19,9 @@ const SEO_KIT_FOOTER =
 const CRO_KIT_FOOTER =
   "\nFree MIT CLI: https://github.com/WooodHead/shopify-cro-audit-cli-lite\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
 
+/** 商业利基查询结果底部引导至实时自助 MCP、按次付费接口与定制简报 */
 const NICHE_FOOTER =
-  "\nMore live checks and open-source docs: https://mcp.windtask.com\nLive Pay-Per-Event APIs (Apify Store): 31k+ SaaS ($4/1K) https://apify.com/windseed/saas-pricing-traffic-intelligence | Digital Products ($2/1K) https://apify.com/windseed/digital-products-marketplace-intel\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
+  "\nNeed live queries beyond 40 curated rows? Connect MarketScope MCP (https://marketscope.windseed.app/mcp) for 31.6k commercial SaaS pricing pages, 259k digital products & 8M+ app store records — instant $19 Credit Pack or $19/mo Pro: https://marketscope.windseed.app/#pricing\nMore live checks and open-source docs: https://mcp.windtask.com\nLive Pay-Per-Event APIs (Apify Store): 31k+ SaaS ($4/1K) https://apify.com/windseed/saas-pricing-traffic-intelligence | Digital Products ($2/1K) https://apify.com/windseed/digital-products-marketplace-intel\nCustom competitor pricing brief ($20) or full teardown & rewrite ($100): https://audit.windtask.com/#pricing";
 
 /** 去除 DNS TXT 记录外层引号并拼接多段字符串 */
 function stripTxtQuotes(raw: string): string {

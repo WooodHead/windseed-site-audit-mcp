@@ -291,6 +291,10 @@ const LLMS_TXT = `# WindSeed Site Audit MCP Server
 ## Custom Research & Rewrites (TeardownDesk)
 - Competitor Pricing & Pain-Point Pack ($20 one-time, 24h) & Full Teardown + Rewrite ($100 one-time, 48h): https://audit.windtask.com/#pricing
 
+## Live Market-Intel MCP (MarketScope)
+- Remote endpoint (free 10 calls/day without key): https://marketscope.windseed.app/mcp
+- Self-serve $19 Credit Pack or $19/mo Pro (31.6k SaaS pricing pages, 259k digital products & 8M+ app store records): https://marketscope.windseed.app/#pricing
+
 ## Live Pay-Per-Event Data APIs (Apify Store)
 - SaaS Pricing & Traffic Database (31k+ Tools, $4/1K): https://apify.com/windseed/saas-pricing-traffic-intelligence
 - Digital Products Marketplace Intel ($2/1K): https://apify.com/windseed/digital-products-marketplace-intel
