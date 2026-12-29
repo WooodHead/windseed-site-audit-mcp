@@ -40,6 +40,15 @@ All audits are automated informational checks only and do not constitute legal, 
 
 ## Related Resources
 
+- **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=windseed_site_audit_mcp
+- **Live Pay-Per-Event Data Actors (Apify Store)**:
+  - [SaaS Pricing & Traffic Intelligence](https://apify.com/windseed/saas-pricing-traffic-intelligence)
+  - [Digital Products Marketplace Intel](https://apify.com/windseed/digital-products-marketplace-intel)
+  - [Apple App Store Intelligence](https://apify.com/windseed/apple-app-store-intelligence)
+  - [Google Play Store Intelligence](https://apify.com/windseed/google-play-store-intelligence)
+  - [Chrome Web Store Intelligence](https://apify.com/windseed/chrome-web-store-intelligence)
+- **Glama Connector Listing**: https://glama.ai/mcp/connectors/com.windtask/site-audit
+- **Listed in Awesome MCP Servers**: https://sagargupta.online/awesome-mcp-servers/?q=WindSeed%20Site%20Audit%20MCP
 - **Free MIT Audit CLIs**:
   - https://github.com/WooodHead/seo-email-audit-cli-lite
   - https://github.com/WooodHead/shopify-cro-audit-cli-lite
