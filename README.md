@@ -49,6 +49,7 @@ All audits are automated informational checks only and do not constitute legal, 
 
 ## Related Resources
 
+- **Live Market-Intel MCP (MarketScope)**: https://marketscope.windseed.app/mcp (free 10 calls/day; instant $19 Credit Pack or $19/mo Pro for 31.6k SaaS pricing pages, 259k digital products & 8M+ app store records: https://marketscope.windseed.app/#pricing)
 - **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=windseed_site_audit_mcp (custom competitor pricing brief `$20` / full teardown & rewrite `$100`: https://audit.windtask.com/#pricing)
 - **Live Pay-Per-Event Data Actors (Apify Store)**:
   - [SaaS Pricing & Traffic Intelligence](https://apify.com/windseed/saas-pricing-traffic-intelligence)
@@ -57,7 +58,10 @@ All audits are automated informational checks only and do not constitute legal, 
   - [Google Play Store Intelligence](https://apify.com/windseed/google-play-store-intelligence)
   - [Chrome Web Store Intelligence](https://apify.com/windseed/chrome-web-store-intelligence)
 - **Glama Connector Listing**: https://glama.ai/mcp/connectors/com.windtask/site-audit
-- **Listed in Awesome MCP Servers**: https://sagargupta.online/awesome-mcp-servers/?q=WindSeed%20Site%20Audit%20MCP
+- **Listed in Awesome MCP Servers**:
+  - [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/13074)
+  - [Sagargupta16/awesome-mcp-servers](https://sagargupta.online/awesome-mcp-servers/?q=WindSeed%20Site%20Audit%20MCP)
+  - [MobinX/awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list/commit/3332694)
 - **Free MIT Audit CLIs**:
   - https://github.com/WooodHead/seo-email-audit-cli-lite
   - https://github.com/WooodHead/shopify-cro-audit-cli-lite
