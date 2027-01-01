@@ -49,7 +49,7 @@ All audits are automated informational checks only and do not constitute legal, 
 
 ## Related Resources
 
-- **Live Market-Intel MCP (MarketScope)**: https://marketscope.windseed.app/mcp (free 10 calls/day; instant $19 Credit Pack or $19/mo Pro for 31.6k SaaS pricing pages, 259k digital products & 8M+ app store records: https://marketscope.windseed.app/#pricing)
+- **Live Market-Intel MCP (MarketScope)**: https://marketscope.windseed.app/mcp (free 2 calls/day; instant $19 Credit Pack or $19/mo Pro for 31.6k SaaS pricing pages, 259k digital products & 8M+ app store records: https://marketscope.windseed.app/#pricing)
 - **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=windseed_site_audit_mcp (custom competitor pricing brief `$20` / full teardown & rewrite `$100`: https://audit.windtask.com/#pricing)
 - **Live Pay-Per-Event Data Actors (Apify Store)**:
   - [SaaS Pricing & Traffic Intelligence](https://apify.com/windseed/saas-pricing-traffic-intelligence)

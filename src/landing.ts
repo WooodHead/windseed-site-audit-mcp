@@ -178,7 +178,7 @@ export function renderLandingHtml(): string {
     <p class="tool-desc">Need live search across millions of records right inside Claude, Cursor, or Codex beyond our 40 curated benchmarks? Use our companion MarketScope MCP server:</p>
     <div class="tool-row">
       <div class="tool-name">MarketScope Live Market-Intel MCP · $19 Credit Pack or $19/mo Pro</div>
-      <p class="tool-desc">Free 10 calls/day with no key at <code>https://marketscope.windseed.app/mcp</code>. Instant self-serve API key checkout unlocks 50 rows/call across 31.6k commercial SaaS pricing pages, 259k digital products, 5.3M App Store apps, 2.57M Google Play apps, and 310k Chrome extensions.</p>
+      <p class="tool-desc">Free 2 calls/day with no key at <code>https://marketscope.windseed.app/mcp</code>. Instant self-serve API key checkout unlocks 50 rows/call across 31.6k commercial SaaS pricing pages, 259k digital products, 5.3M App Store apps, 2.57M Google Play apps, and 310k Chrome extensions.</p>
       <a class="cta-link" href="https://marketscope.windseed.app/#pricing">Get MarketScope API key ($19) →</a>
     </div>
 
